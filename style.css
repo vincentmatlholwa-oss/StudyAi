@@ -1,0 +1,13 @@
+/* Additional custom styles if needed */
+.chat-bubble::-webkit-scrollbar {
+    width: 6px;
+}
+
+.chat-bubble::-webkit-scrollbar-track {
+    background: rgba(75, 85, 99, 0.3);
+}
+
+.chat-bubble::-webkit-scrollbar-thumb {
+    background: linear-gradient(to bottom, #8b5cf6, #ec4899);
+    border-radius: 3px;
+}
